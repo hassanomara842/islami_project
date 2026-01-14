@@ -1,0 +1,62 @@
+name: eslamy
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.0
+  http: ^1.1.0
+  audioplayers: ^5.2.1
+  carousel_slider: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/Splash_Screen.png
+    - assets/frame_1.png
+    - assets/frame_2.png
+    - assets/frame_3.png
+    - assets/frame_4.png
+    - assets/frame_5.png
+    - assets/ic_quran.png
+    - assets/ic_hadeth.png
+    - assets/ic_sebha.png
+    - assets/ic_radio.png
+    - assets/ic_time.png
+    - assets/ic_quran1.png
+    - assets/sectangle.png
+    - assets/background.png
+    - assets/quran_svgrepo.png
+    - assets/header.png
+    - assets/sur_number_frame.png
+    - assets/img_most_recent.png
+    - assets/soura_details_screen.png
+    - assets/img_left_corner.png
+    - assets/img_right_corner.png
+    - assets/Suras/
+    - assets/Hadeeth/
+    - assets/background_hadith_screen.png
+    - assets/hadith_background.png
+    - assets/mosque-02 2.png
+    - assets/Sebha_background.png
+    - assets/راس السبحه.png
+    - assets/sebha_body 1.png
+    - assets/radio_background.png
+    - assets/soundWave.png
+    - assets/reciters.txt
+    - assets/time_tap_background.png
+    - assets/Group 9.png
+    - assets/Rectangle 141.png
+    - assets/azkar/
